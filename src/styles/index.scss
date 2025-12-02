@@ -1,0 +1,35 @@
+@use "./reset.scss";
+
+$dark-accent-color: #FCB07E;
+$light-accent-color:#3581B8;
+$dark-shades: #242522;
+$light-shades: #F3F8F2;
+$bg-color: #2b2c29;
+
+.dark-theme {
+    --main-color: #FCB07E;
+    --bg-color: #2b2c29;
+    --shades-color: #242522;
+}
+.light-theme {
+    --main-color: #3581B8;
+    --bg-color: #F3F8F2;
+    --shades-color: #f9fcf8;
+}
+
+.app {
+    background-color: var(--bg-color);
+    height: 1000px;
+}
+
+.container {
+    display: block;
+    max-width: 1120px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: var(--shades-color);
+    height: 80px;
+}
