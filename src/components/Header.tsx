@@ -1,25 +1,28 @@
 import { FC } from 'react'
+
+import { getCookie } from '@/helpers/cookies'
+
 import { Link } from 'react-router'
+import UserIcon from './UserIcon'
 
 const Header: FC = () => {
+
+    const userID = getCookie("userId")
+
     return (
         <header className='header'>
             <div className="container">
-                <Link to={"/"}>
-
+                <Link className='header__logo' to={"/"}>
                 </Link>
+                
+                {
+                    userID ?
+                    <div className="header__user-profile">
+                        <UserIcon />
+                    </div>:
+                    <button className='header__button button'>Войти</button>
+                }
 
-                <nav className="header__navigation">
-                    <ul>
-                        <li>
-                            <Link to={""}></Link>
-                        </li>
-                    </ul>
-                </nav>
-
-                <div className="header__user-profile">
-
-                </div>
             </div>
         </header>
     )

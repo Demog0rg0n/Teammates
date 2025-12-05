@@ -1,25 +1,30 @@
-@use "./reset.scss";
+@use "./reset.scss"; 
 
-$dark-accent-color: #FCB07E;
-$light-accent-color:#3581B8;
-$dark-shades: #242522;
-$light-shades: #F3F8F2;
-$bg-color: #2b2c29;
+
 
 .dark-theme {
-    --main-color: #FCB07E;
+    --main-color: #f8a36a;
+    --secondary-color: #3581B8;
     --bg-color: #2b2c29;
     --shades-color: #242522;
+    --text-color: #F3F8F2;
 }
 .light-theme {
     --main-color: #3581B8;
+    --secondary-color: #f8a36a;
     --bg-color: #F3F8F2;
     --shades-color: #f9fcf8;
+    --text-color: #242522;
+
 }
 
 .app {
     background-color: var(--bg-color);
-    height: 1000px;
+    color: var(--text-color);
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    min-height: 100dvh;
 }
 
 .container {
@@ -29,7 +34,83 @@ $bg-color: #2b2c29;
     margin: 0 auto;
 }
 
+.button {
+    padding: 15px 25px;
+    font-weight: 500;
+    background-color: var(--main-color);
+    color: var(--shades-color);
+    border-radius: 10px;
+    width: fit-content;
+}
+
 .header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
     background-color: var(--shades-color);
     height: 80px;
+    padding: 10px;
+
+    .container {
+        display: flex;
+        align-items: center;
+        height: 100%;
+        justify-content: space-between;
+    }
+
+    &__logo {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: var(--main-color);
+        display: block;
+    }
+
+    &__user-profile {
+        height: 60px;
+        svg {
+            height: 60px;
+            width: 60px;
+
+            path {
+                fill: var(--main-color);
+            }
+        }
+    }
+}
+
+main {
+    padding-top: 20px;
+}
+
+.filters {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: var(--shades-color);
+    min-width: 400px;
+    height: fit-content;
+
+    .filter {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        .input {
+            width: 100%;
+        }
+    }
+}
+
+.input {
+    position: relative;
+    padding: 15px 25px;
+    font-weight: 500;
+    background-color: #2b2c2985;
+
+    border-radius: 10px;
 }

@@ -1,0 +1,17 @@
+$dark-accent-color: #FCB07E;
+$light-accent-color:#3581B8;
+$dark-shades: #242522;
+$light-shades: #F3F8F2;
+$bg-color: #2b2c29;
+
+@mixin title {
+    font-size: 48px;
+    font-weight: 800px;
+    margin-bottom: 15px;
+}
+
+@mixin subtitle {
+    font-size: 22px;
+    font-weight: 500;
+}
+

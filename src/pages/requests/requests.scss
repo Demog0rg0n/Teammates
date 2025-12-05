@@ -1,0 +1,50 @@
+.requests {
+    .container {
+        display: flex;
+        gap: 30px;
+    }
+
+    &__items {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    .request {
+        padding: 15px;
+        border-radius: 10px;
+        background-color: var(--shades-color);
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        &__title {
+            font-size: 24px;
+        }
+
+        &__subtitle {
+            font-size: 16px;
+            opacity: 0.5;
+        }
+
+        &__button {
+            width: 100%;
+        }
+
+    }
+}
+
+.tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    &__item {
+        padding: 5px 10px;
+        background-color: var(--secondary-color);
+        border-radius: 10px;
+        font-size: 14px;
+    }
+}
+

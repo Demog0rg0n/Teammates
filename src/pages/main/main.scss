@@ -1,0 +1,43 @@
+@use "../../styles/mixins.scss" as *;
+
+.main {
+    padding-top: 100px;
+    text-align: center;
+
+    .container {
+        display: flex;
+        gap: 30px;
+    }
+    
+    &__title {
+        @include title; 
+    }
+
+    &__button {
+        margin-top: 20px;
+    }
+
+    p {
+        max-width: 600px;
+        margin: 0 auto;
+        span {
+            color: $dark-accent-color;
+        }
+    }
+
+    &__content {
+        width: calc(50% - 15px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &__image {
+        background-color: $dark-accent-color;
+        width: calc(50% - 15px);
+        height: 500px;
+        border-radius: 10px;
+    }
+
+}
