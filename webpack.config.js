@@ -43,7 +43,7 @@ export default {
         type: 'asset/resource',
       },
       {
-        test: /\.tsx?$/,               // Обработка файлов .ts и .tsx
+        test: /\.tsx?$/,
         use: 'ts-loader',
         exclude: /node_modules/,
       },
